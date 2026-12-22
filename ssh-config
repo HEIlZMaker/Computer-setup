@@ -1,0 +1,13 @@
+IdentityFile /home/heilz/.ssh/ssh-key-20261208
+User heilz
+Host kube
+	Hostname 192.168.0.29
+Host nas
+        Hostname 192.168.0.27
+Host prox
+	Hostname 192.168.0.17
+Host github.com
+	HostName github.com
+	User git
+	IdentityFile ~/.ssh/id_ed25519 
+
